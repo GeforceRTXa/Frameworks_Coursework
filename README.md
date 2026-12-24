@@ -10,12 +10,17 @@
 Frameworks_Coursework/
 ├── README.md
 ├── notebooks/
+│   ├── Картинки_обучение_детектора.ipynb
+│   ├── Картинки_анализ_синтетики_и_моделей.ipynb
+│   ├── Картинки_анализ_обученной_модели.ipynb
+│   ├── Текст_обучение_и_анализ_классификатора.ipynb
 │   └── Курсовая_по_Фреймворкам_для_анализа_данных_(разметка).ipynb
 ├── text_data/
 │   ├── handmade/
-│   │   └── data.csv
+│   │   └── handmade.zip
 │   └── generated/
-│       └── data.csv
+│       ├── train.zip
+│       └── train_small.zip
 └── image_data/
     ├── raw/
     │   ├── handmade/
@@ -34,8 +39,12 @@ Frameworks_Coursework/
 - **по стадии обработки** (для изображений): `raw` — исходные файлы как есть, `clean` — обработанные изображения.
 
 ### `notebooks/`
-Jupyter-ноутбук с кодом курсовой.
+Jupyter-ноутбуки с кодом курсовой.
 
 ### `text_data/`
 Данные для классификации эмоций в тексте, дополнение к датасету
 [AI-Roadmap/test_emotion_classification_10k_qwen3_8B](https://huggingface.co/datasets/AI-Roadmap/test_emotion_classification_10k_qwen3_8B).
+
+### `image_data/`
+Данные для детекции мобов из Minecraft на изображениях, дополнение к датасету
+[pierreayfri/minecraft-mobs](https://www.kaggle.com/datasets/pierreayfri/minecraft-mobs).
