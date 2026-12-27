@@ -23,8 +23,7 @@ Frameworks_Coursework/
 │       └── train_small.zip
 └── image_data/
     ├── raw/
-    │   ├── handmade/
-    │   └── generated/
+    │   └── handmade/
     └── clean/
         ├── handmade/
         │   ├── images/
