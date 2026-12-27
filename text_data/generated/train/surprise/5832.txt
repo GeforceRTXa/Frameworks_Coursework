@@ -1,0 +1,1 @@
+They actually got the model to self-correct its own logical flaw within the prompt chain—that was a significant leap in meta-cognition I didn't anticipate.

@@ -1,0 +1,1 @@
+You recommend a bandwidth based solely on datasheet numbers without accounting for temperature drift or load mismatch! This is irresponsible engineering advice.

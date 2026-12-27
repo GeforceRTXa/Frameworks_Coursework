@@ -1,0 +1,1 @@
+You are mixing analog and digital signals on the same plane without adequate physical separation! This is a fundamental violation of EMC principles; it will fail spectacularly!

@@ -1,0 +1,1 @@
+I thought prompts were simple text strings, but learning about temperature and top-p sampling parameters completely changed how I understood generative control. Mind blown.

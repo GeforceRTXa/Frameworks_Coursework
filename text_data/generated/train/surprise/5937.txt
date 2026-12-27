@@ -1,0 +1,1 @@
+I had no idea that utilizing an LC ladder filter in this specific order would drastically improve rejection ratio compared to a standard cascaded design. Very unexpected optimization.

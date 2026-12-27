@@ -1,0 +1,1 @@
+It's depressing how many times we have to re-explain basic differential signaling principles just because of faulty assumptions about ground loops.

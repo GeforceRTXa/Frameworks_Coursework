@@ -1,0 +1,1 @@
+If the models are trained on our entire historical data set, do we risk creating a feedback loop that simply solidifies existing biases and injustices?

@@ -1,0 +1,1 @@
+If the supply rail dips even slightly during high transmission duty cycles, won't that cause non-linear distortion in the mixer output? I worry about overheating things.

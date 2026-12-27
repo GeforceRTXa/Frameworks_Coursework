@@ -1,0 +1,1 @@
+If something is advertised as a universal fix, it needs to provide demonstrable evidence that works for *all* cases, not just the highly filtered examples.

@@ -1,0 +1,1 @@
+The concept of 'AI drift'—where the model slowly deviates from its intended ethical guardrails over time—is an unseen risk that keeps me awake at night.

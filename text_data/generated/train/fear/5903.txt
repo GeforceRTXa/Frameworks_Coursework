@@ -1,0 +1,1 @@
+Has anyone actually tested the RF shielding on these cheap modules? Because if they fail in a noisy environment, I'm genuinely worried about my whole setup.

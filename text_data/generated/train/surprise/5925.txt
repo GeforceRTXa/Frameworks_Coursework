@@ -1,0 +1,1 @@
+Oh, so adjusting the bias voltage slightly actually shifts the operating point just enough to reduce intermodulation distortion substantially? That's clever circuit tweaking.

@@ -1,0 +1,1 @@
+I'm nervous about connecting high voltage DC directly to sensitive low-level IF inputs without proper isolation.

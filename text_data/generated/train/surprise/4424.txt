@@ -1,0 +1,1 @@
+Wait, was the round timer actually paused when we called for the medic? My gut tells me something's up!

@@ -1,0 +1,1 @@
+What if the infrastructure required to run these massive models fails globally? The dependency level seems utterly unsustainable in a real crisis.

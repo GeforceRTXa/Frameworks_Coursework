@@ -1,0 +1,1 @@
+It turns out that adjusting the geometry of the balun slightly improves common-mode rejection by several decibels. I never would have predicted that from theory alone.

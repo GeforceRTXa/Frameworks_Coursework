@@ -1,0 +1,1 @@
+What if the thermal runaway happens too quickly? If we hit high power output unexpectedly, won't the whole amplifier stage just vaporize? I feel uneasy thinking about component failure.

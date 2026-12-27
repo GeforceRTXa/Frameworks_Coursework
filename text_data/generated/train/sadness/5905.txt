@@ -1,0 +1,1 @@
+It seems like everyone just jumps straight to using SDRs now; the beauty of properly designed analog front ends is completely lost, isn't it?

@@ -1,0 +1,1 @@
+You claim 'high Q factor,' but your circuit diagram shows multiple sources of parasitic coupling! Did you even run an SPICE model or did you just draw it by hand in MS Paint?

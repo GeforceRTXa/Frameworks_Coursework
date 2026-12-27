@@ -1,0 +1,1 @@
+Are you telling me to use a simple resistor network as a frequency divider for high-speed digital signals without considering parasitic capacitance? This approach is laughable!

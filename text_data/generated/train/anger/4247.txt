@@ -1,0 +1,1 @@
+If you're going to complain about lag on massive builds, at least learn how to properly optimize your chunk loading boundaries first, genius.

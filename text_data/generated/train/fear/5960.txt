@@ -1,0 +1,1 @@
+If these power supplies aren't perfectly regulated, I genuinely worry about frying my delicate RF front end.

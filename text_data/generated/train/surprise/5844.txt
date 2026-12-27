@@ -1,0 +1,1 @@
+The way they implemented conditional logic into the text generation flow means it can handle multi-step instructions without forgetting the initial context, which is huge.

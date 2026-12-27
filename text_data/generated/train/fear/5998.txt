@@ -1,0 +1,1 @@
+If my power budget calculation is flawed, I might run the entire system into thermal shutdown under heavy load.

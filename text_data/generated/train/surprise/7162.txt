@@ -1,0 +1,1 @@
+So the optimal approach isn't brute force, but exploiting the environmental physics? That changes everything about how I plan to build this.

@@ -1,0 +1,1 @@
+Just realized that moving the antenna feed point an inch changes the impedance match dramatically and brings us right back into optimal operating range! Small tweaks make huge differences.

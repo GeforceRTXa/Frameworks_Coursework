@@ -1,0 +1,1 @@
+This new antenna design actually boosts gain in the desired band without creating any significant ripple! I think I've found a viable solution for that long-range link we needed.

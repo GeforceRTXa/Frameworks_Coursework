@@ -1,0 +1,1 @@
+I wish more people would share their complete BOMs and schematics detailing the physical constraints and real-world limitations they faced when building these complex RF systems.

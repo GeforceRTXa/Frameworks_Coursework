@@ -1,0 +1,1 @@
+It’s disheartening watching perfect contraptions fail because of one tiny oversight in the base resource calculations; sometimes it feels unfair.

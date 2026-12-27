@@ -1,0 +1,1 @@
+What happens to job categories that rely purely on pattern recognition when those patterns are suddenly computable by a machine overnight?

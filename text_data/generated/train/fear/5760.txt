@@ -1,0 +1,1 @@
+What happens when the foundational models become too complex for even top researchers to truly audit? That's a systemic vulnerability, isn't it?
