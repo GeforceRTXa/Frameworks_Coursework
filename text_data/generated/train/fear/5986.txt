@@ -1,0 +1,1 @@
+If I miscalculate the coupling capacitance by even a tiny amount, I'm worried the whole system could enter instability mode.

@@ -1,0 +1,1 @@
+Knowing that minor changes in antenna physical length can shift the resonance frequency so dramatically changes how I approach optimization.

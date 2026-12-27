@@ -1,0 +1,1 @@
+Finally figured out how to trap a Ghast using sticky pistons and dispensers! This whole server just got better.

@@ -1,0 +1,1 @@
+Did anyone else notice how easily you can make the AI adopt a completely different historical dialect just by tweaking the prompt parameters? Wild.

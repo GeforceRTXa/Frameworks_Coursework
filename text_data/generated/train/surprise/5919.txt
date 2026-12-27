@@ -1,0 +1,1 @@
+That particular filter topology seems incredibly efficient for rejecting out-of-band noise while maintaining signal integrity at these frequencies. How did you optimize the stray capacitance so well?

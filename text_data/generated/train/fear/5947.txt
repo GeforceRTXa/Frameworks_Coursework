@@ -1,0 +1,1 @@
+If this coupling capacitor degrades over time, won't it slowly introduce phase shift distortion that we won't notice until the system is already failing? That subtle decay worries me deeply.

@@ -1,0 +1,1 @@
+Nobody told you that using a common signal ground point for both digital clocks and analog RF signals is an instant recipe for noise contamination! Read the textbook!

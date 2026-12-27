@@ -1,0 +1,1 @@
+Why isn't anyone talking seriously enough about who owns the data scraped from public websites to train these massive models? That revenue stream has to go somewhere!

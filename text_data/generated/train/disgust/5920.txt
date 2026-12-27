@@ -1,0 +1,1 @@
+I cannot believe this person thinks that taping wires to a PCB count as 'soldering.' It’s an absolute mess and will fail under minimal thermal stress.

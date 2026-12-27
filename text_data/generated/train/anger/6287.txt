@@ -1,0 +1,1 @@
+If the system keeps crashing, it's because of poor coding practices.

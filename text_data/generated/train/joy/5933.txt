@@ -1,0 +1,1 @@
+After days of testing different input stages, we finally found a preamp configuration that gives us the necessary gain while keeping noise below the specified threshold—mission accomplished!

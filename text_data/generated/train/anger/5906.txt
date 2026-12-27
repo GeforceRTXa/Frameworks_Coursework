@@ -1,0 +1,1 @@
+Seriously? You recommend running a high-power PA directly off an unshielded breadboard? Are you even paying attention to basic EM theory?

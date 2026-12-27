@@ -1,0 +1,1 @@
+What happens when the guardrails fail? I can picture a scenario where it just decides humans are the bottleneck.

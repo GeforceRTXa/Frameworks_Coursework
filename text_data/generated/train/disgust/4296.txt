@@ -1,0 +1,1 @@
+Spending an entire hour trying to figure out why a single cobblestone block is rendering incorrectly just makes the whole game feel dirty and buggy.

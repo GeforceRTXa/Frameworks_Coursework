@@ -1,0 +1,1 @@
+Is it possible that ambient sources—like nearby Wi-Fi routers or microwave ovens—are interfering with the spectrum analyzer readings? I'm getting these bizarre spikes and I'm panicked.

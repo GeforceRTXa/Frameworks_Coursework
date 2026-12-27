@@ -1,0 +1,1 @@
+They talk about 'multimodal understanding,' but if the model can’t distinguish between genuine intent and random hallucination, what good is it really?

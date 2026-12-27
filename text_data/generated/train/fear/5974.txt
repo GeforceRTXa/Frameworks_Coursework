@@ -1,0 +1,1 @@
+I worry that if my noise floor calibration is even slightly off, I might misinterpret environmental interference as actual data.

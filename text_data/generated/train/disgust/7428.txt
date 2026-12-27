@@ -1,0 +1,1 @@
+The way they treat service workers like disposable parts of a machine is just utterly vile.

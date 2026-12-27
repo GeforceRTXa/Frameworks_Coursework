@@ -1,0 +1,1 @@
+Wow, the measured VSWR dip right at that specific load impedance confirms exactly what we hypothesized about the feedline geometry. Textbook perfect confirmation.

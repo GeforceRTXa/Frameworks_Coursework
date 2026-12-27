@@ -1,0 +1,1 @@
+Wait, so they trained this whole model on *all* of Reddit? That’s frankly overwhelming data.

@@ -1,0 +1,1 @@
+I spent three hours tracking down this specific bandwidth resistor, only to realize it’s discontinued and replaced by something entirely different with questionable performance specs. Such a waste of time.

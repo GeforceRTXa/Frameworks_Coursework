@@ -1,0 +1,1 @@
+It feels like every time I finally get into deep redstone engineering, the developers change the logic gate mechanics slightly to ruin it.

@@ -1,0 +1,1 @@
+No way, adjusting the clock source from 50 MHz to 240 MHz fundamentally changes the entire detection methodology? Wow.

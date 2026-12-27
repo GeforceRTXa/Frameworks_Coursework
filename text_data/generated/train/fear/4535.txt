@@ -1,0 +1,1 @@
+I’m worried about getting stuck in endless patches where nothing actually changes and we just get worse hitbox detection every single time.

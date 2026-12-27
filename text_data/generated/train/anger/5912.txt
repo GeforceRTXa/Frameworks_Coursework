@@ -1,0 +1,1 @@
+Just say 'decoupling capacitance'! It’s not some esoteric buzzword; it's fundamental circuit theory you need to understand before making claims about stable operation.

@@ -1,0 +1,1 @@
+That small detail in the generated image—the slight asymmetry—suggests a fascinating bias in the training data source.

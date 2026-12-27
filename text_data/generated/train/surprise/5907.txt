@@ -1,0 +1,1 @@
+Wow, I didn't know you could get that much linearity out of a simple op-amp stage just by optimizing the decoupling network like that. Impressive work.

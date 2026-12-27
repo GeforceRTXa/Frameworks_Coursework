@@ -1,0 +1,1 @@
+Just saw the patch notes and felt like my whole mining routine was completely undermined by a single random tweak to ore yield calculation.

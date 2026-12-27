@@ -1,0 +1,1 @@
+I just read a paper suggesting that optimizing AI for local edge devices might be the next big hurdle, totally changing how we deploy these tools in private settings.

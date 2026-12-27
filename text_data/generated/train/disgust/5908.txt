@@ -1,0 +1,1 @@
+Looking at this wiring job makes my teeth ache. Why are there jumper wires draped over components instead of using proper perfboard or custom PCBs? It’s an eyesore.

@@ -1,0 +1,1 @@
+I remember when we were all using discrete NPN transistors for everything. There was a certain mechanical satisfaction to building something entirely from scratch before these fancy modules appeared.

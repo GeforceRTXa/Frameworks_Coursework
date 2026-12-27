@@ -1,0 +1,1 @@
+You clearly didn't read the datasheet! The operational temperature range is irrelevant if you overload the input stage first.

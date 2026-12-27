@@ -1,0 +1,1 @@
+If we don't develop robust watermarking or detection methods soon, every digital interaction will be inherently suspect, and that changes everything about privacy.

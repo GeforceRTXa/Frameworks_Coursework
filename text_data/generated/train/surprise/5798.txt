@@ -1,0 +1,1 @@
+It’s weird how much of the current hype focuses on *what* the AI can do, rather than the fundamental, underlying computational theory that makes it possible in the first place.

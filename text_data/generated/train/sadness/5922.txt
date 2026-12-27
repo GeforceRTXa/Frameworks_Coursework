@@ -1,0 +1,1 @@
+It's tough because most tutorials skip over the necessary calculations involving skin effect resistance at higher frequencies, assuming everyone knows it intuitively.
